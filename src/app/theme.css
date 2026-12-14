@@ -1,0 +1,8 @@
+/* Theme: warm black + 25 Hours red (layout after torquestudio.es).
+   Colours in dozfx.css are driven by the --*-rgb tokens declared at its top. */
+
+/* The source art is magenta; hue-shift flat images to red. WebGL shaders and
+   canvas strokes are re-coloured in site.min.js. Photos are left untouched. */
+.hero__lite img, .foot__planet, .foot__moon {
+  filter: hue-rotate(60deg);
+}
