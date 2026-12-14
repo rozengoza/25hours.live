@@ -6,3 +6,17 @@
 .hero__lite img, .foot__planet, .foot__moon {
   filter: hue-rotate(60deg);
 }
+
+/* Comic CAT (Vitaly Lazarenko; free for personal and commercial use per the author) carries the big headlines; Space Grotesk stays on body copy. */
+@font-face {
+  font-family: "Comic CAT";
+  src: url(/sites/dozfx/fonts/comic-cat.ttf) format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+.hero__title, .hero__claim, .phero__title, .depth__title, .spiral__title, .closing__title,
+.statement__text, .mq__track span, .menu__links a, .f-display, .rot.acc {
+  font-family: "Comic CAT", var(--f-display);
+  letter-spacing: 0;
+}
