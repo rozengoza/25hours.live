@@ -15,9 +15,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "dozfx — Digital Creative Studio in Limassol, Cyprus",
+  title: "25 Hours | Creative Marketing Agency from Nepal",
   description:
-    "dozfx is a digital creative studio in Limassol, Cyprus: brand identity, websites, campaigns and AI visibility. Human taste, machine speed.",
+    "At 25 Hours, we go beyond the conventional branding, advertising, and marketing strategies to come up with something that is out of the box.",
   icons: { icon: "/sites/dozfx/img/icon.svg", apple: "/sites/dozfx/img/apple-touch-icon.png" },
   manifest: "/sites/dozfx/site.webmanifest",
 };

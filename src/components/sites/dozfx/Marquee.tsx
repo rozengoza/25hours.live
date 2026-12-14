@@ -3,7 +3,7 @@
 export function Marquee() {
   return (
     <>
-<div className="mq" data-marquee="" data-cursor="Drag" aria-hidden="true"><div className="mq__track"><span>Fewer meetings</span><i className="mq__dot"></i><span>Better work</span><i className="mq__dot"></i><span>Clear timelines</span><i className="mq__dot"></i><span>No templates</span><i className="mq__dot"></i><span>Fewer meetings</span><i className="mq__dot"></i><span>Better work</span><i className="mq__dot"></i><span>Clear timelines</span><i className="mq__dot"></i><span>No templates</span><i className="mq__dot"></i></div></div>
+<div className="mq" data-marquee="" data-cursor="Drag" aria-hidden="true"><div className="mq__track"><span>Timeless Creatives</span><i className="mq__dot"></i><span>Raise eyebrows</span><i className="mq__dot"></i><span>Turn heads</span><i className="mq__dot"></i><span>Win awards</span><i className="mq__dot"></i><span>Timeless Creatives</span><i className="mq__dot"></i><span>Raise eyebrows</span><i className="mq__dot"></i><span>Turn heads</span><i className="mq__dot"></i><span>Win awards</span><i className="mq__dot"></i></div></div>
     </>
   );
 }
