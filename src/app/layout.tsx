@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   title: "25 Hours | Creative Marketing Agency from Nepal",
   description:
     "At 25 Hours, we go beyond the conventional branding, advertising, and marketing strategies to come up with something that is out of the box.",
-  icons: { icon: "/sites/dozfx/img/icon.svg", apple: "/sites/dozfx/img/apple-touch-icon.png" },
+  icons: { icon: "/sites/dozfx/img/25hours-icon.svg" },
   manifest: "/sites/dozfx/site.webmanifest",
 };
 
