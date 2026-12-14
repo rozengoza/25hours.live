@@ -45,3 +45,7 @@ html.pre-lock .hero *, html.pre-lock .hero { animation-play-state: paused !impor
 /* Safety net: if the preloader script never runs, do not trap the visitor. */
 #pre { animation: preFailsafe 0s linear 25s forwards; }
 @keyframes preFailsafe { to { visibility: hidden; pointer-events: none; } }
+
+/* 20 client logos from 25hours.live: five per row on desktop gives four even rows. */
+@media (min-width: 1024px) { .logos { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+.logo-cell img { width: 58%; max-height: 62%; object-fit: contain; opacity: .85; }
